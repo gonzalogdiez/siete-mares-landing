@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Siete Mares">
+  <rect width="64" height="64" rx="32" fill="#373454"/>
+  <path d="M22 17h25L32.5 49h-8L36.8 24H22z" fill="#F0E8D4"/>
+  <path d="M17 42c4-4 8-4 12 0s8 4 12 0 8-4 12 0" fill="none" stroke="#5691B5" stroke-width="4" stroke-linecap="round"/>
+</svg>
